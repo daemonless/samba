@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-13T23:51:39Z",
+  "generated": "2026-11-28T09:07:11Z",
   "image": "samba",
   "tags": {
     "422-pkg": {
       "app_version": "4.22.11_2",
       "arch": "amd64",
-      "generated": "2026-11-13T23:40:27Z",
+      "generated": "2026-11-28T08:59:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -280,7 +280,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4,1"
           },
           {
             "licenses": [
@@ -294,7 +294,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "name": "gamin",
@@ -580,7 +580,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1020,7 +1020,7 @@
     "422-pkg-latest": {
       "app_version": "4.22.11_3",
       "arch": "amd64",
-      "generated": "2026-11-13T23:40:57Z",
+      "generated": "2026-11-28T08:56:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1274,7 +1274,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -1295,7 +1295,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4_1,1"
           },
           {
             "licenses": [
@@ -1309,7 +1309,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0"
           },
           {
             "name": "gamin",
@@ -1357,11 +1357,12 @@
               "LGPL21+"
             ],
             "name": "gnutls",
-            "version": "3.8.13"
+            "version": "3.8.14"
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -1448,7 +1449,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.1"
           },
           {
             "licenses": [
@@ -1493,7 +1494,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
@@ -1581,7 +1582,7 @@
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.6"
           },
           {
             "licenses": [
@@ -1595,7 +1596,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -1609,14 +1610,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-aioquic",
-            "version": "1.3.0_1"
+            "version": "1.8.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-anyio",
-            "version": "4.15.1"
+            "version": "4.16.0"
           },
           {
             "licenses": [
@@ -1638,7 +1639,7 @@
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.7.22"
+            "version": "2026.10.23"
           },
           {
             "licenses": [
@@ -1653,7 +1654,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1_1,1"
+            "version": "50.0.2,1"
           },
           {
             "licenses": [
@@ -1688,14 +1689,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "licenses": [
@@ -1716,7 +1717,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-markdown",
-            "version": "3.11"
+            "version": "3.11.3"
           },
           {
             "licenses": [
@@ -1739,14 +1740,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-pylsqpack",
-            "version": "0.3.24"
+            "version": "1.1.1"
           },
           {
             "licenses": [
@@ -1790,14 +1791,14 @@
               "APACHE20"
             ],
             "name": "py312-trio",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-truststore",
-            "version": "0.10.4_1"
+            "version": "0.10.5"
           },
           {
             "licenses": [
@@ -1811,7 +1812,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1872,12 +1873,12 @@
           {
             "name": "aioquic",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.8.0"
           },
           {
             "name": "anyio",
             "purl": "",
-            "version": "4.15.1"
+            "version": "4.16.0"
           },
           {
             "name": "async-generator",
@@ -1892,7 +1893,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.7.22"
+            "version": "2026.10.23"
           },
           {
             "name": "cffi",
@@ -1902,7 +1903,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.1"
+            "version": "50.0.2"
           },
           {
             "name": "dnspython",
@@ -1932,12 +1933,12 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "name": "hyperframe",
@@ -1952,7 +1953,7 @@
           {
             "name": "markdown",
             "purl": "",
-            "version": "3.11"
+            "version": "3.11.3"
           },
           {
             "name": "outcome",
@@ -1967,12 +1968,12 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "name": "pylsqpack",
             "purl": "",
-            "version": "0.3.24"
+            "version": "1.1.1"
           },
           {
             "name": "pyopenssl",
@@ -2002,12 +2003,12 @@
           {
             "name": "trio",
             "purl": "",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "name": "truststore",
             "purl": "",
-            "version": "0.10.4"
+            "version": "0.10.5"
           },
           {
             "name": "typing_extensions",
@@ -2035,7 +2036,7 @@
     "423-pkg": {
       "app_version": "4.23.13",
       "arch": "amd64",
-      "generated": "2026-11-13T23:41:11Z",
+      "generated": "2026-11-28T08:57:13Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2310,7 +2311,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4,1"
           },
           {
             "licenses": [
@@ -2324,7 +2325,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.9.0"
+            "version": "2.10.0"
           },
           {
             "name": "gamin",
@@ -2610,7 +2611,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -3048,9 +3049,9 @@
       }
     },
     "423-pkg-krb": {
-      "app_version": "4.23.13_2",
+      "app_version": "4.23.13_3",
       "arch": "amd64",
-      "generated": "2026-11-13T23:50:58Z",
+      "generated": "2026-11-28T09:06:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3304,7 +3305,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -3325,7 +3326,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4_1,1"
           },
           {
             "licenses": [
@@ -3339,7 +3340,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0"
           },
           {
             "name": "gamin",
@@ -3387,11 +3388,12 @@
               "LGPL21+"
             ],
             "name": "gnutls",
-            "version": "3.8.13"
+            "version": "3.8.14"
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -3422,7 +3424,7 @@
               "MIT"
             ],
             "name": "krb5",
-            "version": "1.22.2_4"
+            "version": "1.22.3"
           },
           {
             "licenses": [
@@ -3485,7 +3487,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.1"
           },
           {
             "licenses": [
@@ -3530,7 +3532,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
@@ -3625,7 +3627,7 @@
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.6"
           },
           {
             "licenses": [
@@ -3639,7 +3641,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -3653,14 +3655,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-aioquic",
-            "version": "1.3.0_1"
+            "version": "1.8.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-anyio",
-            "version": "4.15.1"
+            "version": "4.16.0"
           },
           {
             "licenses": [
@@ -3682,7 +3684,7 @@
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.7.22"
+            "version": "2026.10.23"
           },
           {
             "licenses": [
@@ -3697,7 +3699,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1_1,1"
+            "version": "50.0.2,1"
           },
           {
             "licenses": [
@@ -3732,14 +3734,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "licenses": [
@@ -3760,7 +3762,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-markdown",
-            "version": "3.11"
+            "version": "3.11.3"
           },
           {
             "licenses": [
@@ -3783,14 +3785,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-pylsqpack",
-            "version": "0.3.24"
+            "version": "1.1.1"
           },
           {
             "licenses": [
@@ -3834,14 +3836,14 @@
               "APACHE20"
             ],
             "name": "py312-trio",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-truststore",
-            "version": "0.10.4_1"
+            "version": "0.10.5"
           },
           {
             "licenses": [
@@ -3855,7 +3857,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -3869,7 +3871,7 @@
               "GPLv3+"
             ],
             "name": "samba423",
-            "version": "4.23.13_2"
+            "version": "4.23.13_3"
           },
           {
             "licenses": [
@@ -3916,12 +3918,12 @@
           {
             "name": "aioquic",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.8.0"
           },
           {
             "name": "anyio",
             "purl": "",
-            "version": "4.15.1"
+            "version": "4.16.0"
           },
           {
             "name": "async-generator",
@@ -3936,7 +3938,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.7.22"
+            "version": "2026.10.23"
           },
           {
             "name": "cffi",
@@ -3946,7 +3948,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.1"
+            "version": "50.0.2"
           },
           {
             "name": "dnspython",
@@ -3976,12 +3978,12 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "name": "hyperframe",
@@ -3996,7 +3998,7 @@
           {
             "name": "markdown",
             "purl": "",
-            "version": "3.11"
+            "version": "3.11.3"
           },
           {
             "name": "outcome",
@@ -4011,12 +4013,12 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "name": "pylsqpack",
             "purl": "",
-            "version": "0.3.24"
+            "version": "1.1.1"
           },
           {
             "name": "pyopenssl",
@@ -4046,12 +4048,12 @@
           {
             "name": "trio",
             "purl": "",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "name": "truststore",
             "purl": "",
-            "version": "0.10.4"
+            "version": "0.10.5"
           },
           {
             "name": "typing_extensions",
@@ -4079,7 +4081,7 @@
     "423-pkg-latest": {
       "app_version": "4.23.13_2",
       "arch": "amd64",
-      "generated": "2026-11-13T23:40:24Z",
+      "generated": "2026-11-28T08:57:48Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4333,7 +4335,7 @@
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -4354,7 +4356,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4_1,1"
           },
           {
             "licenses": [
@@ -4368,7 +4370,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0"
           },
           {
             "name": "gamin",
@@ -4416,11 +4418,12 @@
               "LGPL21+"
             ],
             "name": "gnutls",
-            "version": "3.8.13"
+            "version": "3.8.14"
           },
           {
             "licenses": [
-              "ICU"
+              "BSD-3-Clause",
+              "Unicode-3.0"
             ],
             "name": "icu",
             "version": "76.1,1"
@@ -4507,7 +4510,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.1"
           },
           {
             "licenses": [
@@ -4552,7 +4555,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
@@ -4640,7 +4643,7 @@
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.6"
           },
           {
             "licenses": [
@@ -4654,7 +4657,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.3"
           },
           {
             "licenses": [
@@ -4668,14 +4671,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-aioquic",
-            "version": "1.3.0_1"
+            "version": "1.8.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-anyio",
-            "version": "4.15.1"
+            "version": "4.16.0"
           },
           {
             "licenses": [
@@ -4697,7 +4700,7 @@
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.7.22"
+            "version": "2026.10.23"
           },
           {
             "licenses": [
@@ -4712,7 +4715,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1_1,1"
+            "version": "50.0.2,1"
           },
           {
             "licenses": [
@@ -4747,14 +4750,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "licenses": [
@@ -4775,7 +4778,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-markdown",
-            "version": "3.11"
+            "version": "3.11.3"
           },
           {
             "licenses": [
@@ -4798,14 +4801,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pycparser",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-pylsqpack",
-            "version": "0.3.24"
+            "version": "1.1.1"
           },
           {
             "licenses": [
@@ -4849,14 +4852,14 @@
               "APACHE20"
             ],
             "name": "py312-trio",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "py312-truststore",
-            "version": "0.10.4_1"
+            "version": "0.10.5"
           },
           {
             "licenses": [
@@ -4870,7 +4873,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -4931,12 +4934,12 @@
           {
             "name": "aioquic",
             "purl": "",
-            "version": "1.3.0"
+            "version": "1.8.0"
           },
           {
             "name": "anyio",
             "purl": "",
-            "version": "4.15.1"
+            "version": "4.16.0"
           },
           {
             "name": "async-generator",
@@ -4951,7 +4954,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.7.22"
+            "version": "2026.10.23"
           },
           {
             "name": "cffi",
@@ -4961,7 +4964,7 @@
           {
             "name": "cryptography",
             "purl": "",
-            "version": "50.0.1"
+            "version": "50.0.2"
           },
           {
             "name": "dnspython",
@@ -4991,12 +4994,12 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.14.0"
+            "version": "2.16.0"
           },
           {
             "name": "hyperframe",
@@ -5011,7 +5014,7 @@
           {
             "name": "markdown",
             "purl": "",
-            "version": "3.11"
+            "version": "3.11.3"
           },
           {
             "name": "outcome",
@@ -5026,12 +5029,12 @@
           {
             "name": "pycparser",
             "purl": "",
-            "version": "3.0"
+            "version": "3.12"
           },
           {
             "name": "pylsqpack",
             "purl": "",
-            "version": "0.3.24"
+            "version": "1.1.1"
           },
           {
             "name": "pyopenssl",
@@ -5061,12 +5064,12 @@
           {
             "name": "trio",
             "purl": "",
-            "version": "0.34.0"
+            "version": "0.35.0"
           },
           {
             "name": "truststore",
             "purl": "",
-            "version": "0.10.4"
+            "version": "0.10.5"
           },
           {
             "name": "typing_extensions",

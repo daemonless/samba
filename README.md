@@ -43,7 +43,7 @@ services:
       - TZ=UTC  # Timezone for the container
     volumes:
       - "/containers/samba:/config"
-      - "/shares:/shares"
+      - "/containers/samba/shares:/shares"
     ports:
       - "445:445"
       - "139:139"
@@ -84,12 +84,12 @@ services:
         - TZ: !ENV '${TZ}'
     volumes:
       - samba: /config
-      - shares: /shares
+      - samba_shares: /shares
 volumes:
   samba:
     device: '/containers/samba'
-  shares:
-    device: '/shares'
+  samba_shares:
+    device: '/containers/samba/shares'
 ```
 
 **Makejail**:
@@ -128,7 +128,7 @@ services:
       - TZ=UTC
     volumes:
       - "/containers/samba:/config"
-      - "/shares:/shares"
+      - "/containers/samba/shares:/shares"
 ```
 
 Save as `bastille-compose.yml`, then run `bastille up`.
