@@ -5,38 +5,41 @@
 
 build:
   variants:
-    - tag: 422-pkg
-      containerfile: Containerfile.pkg
-      pkg_name: samba422
-      args:
-        BASE_VERSION: "15.1"
-        PKG_NAME: "samba422"
-    - tag: 422-pkg-latest
-      containerfile: Containerfile.pkg
-      pkg_name: samba422
-      args:
-        BASE_VERSION: "15.1-latest"
-        PKG_NAME: "samba422"
     - tag: 423-pkg
       containerfile: Containerfile.pkg
       pkg_name: samba423
-      default: true
       args:
         BASE_VERSION: "15.1"
-        PKG_NAME: "samba423"
-      aliases: ["latest"]
     - tag: 423-pkg-latest
       containerfile: Containerfile.pkg
       pkg_name: samba423
       args:
         BASE_VERSION: "15.1-latest"
-        PKG_NAME: "samba423"
     - tag: 423-pkg-krb
       containerfile: Containerfile.krb
       pkg_name: samba423
       args:
         BASE_VERSION: "15.1-latest"
         SAMBA_VERSION: "423"
+      tag_desc: "**MIT Kerberos**. Built from ports with MIT KRB5 instead of Heimdal."
+    - tag: 424-pkg
+      containerfile: Containerfile.pkg
+      pkg_name: samba424
+      default: true
+      args:
+        BASE_VERSION: "15.1"
+      aliases: ["latest"]
+    - tag: 424-pkg-latest
+      containerfile: Containerfile.pkg
+      pkg_name: samba424
+      args:
+        BASE_VERSION: "15.1-latest"
+    - tag: 424-pkg-krb
+      containerfile: Containerfile.krb
+      pkg_name: samba424
+      args:
+        BASE_VERSION: "15.1-latest"
+        SAMBA_VERSION: "424"
       tag_desc: "**MIT Kerberos**. Built from ports with MIT KRB5 instead of Heimdal."
 
 
