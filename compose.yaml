@@ -7,7 +7,7 @@ x-daemonless:
   description: "SMB/CIFS file sharing and Active Directory compatible Domain Controller for FreeBSD."
   upstream_url: "https://www.samba.org/"
   web_url: "https://www.samba.org/"
-  freshports_url: "https://www.freshports.org/net/samba423/"
+  freshports_url: "https://www.freshports.org/net/samba424/"
   user: "root"
   mlock: false
   appjail: true
