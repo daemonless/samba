@@ -18,17 +18,8 @@ SMB/CIFS file sharing and Active Directory compatible Domain Controller for Free
 | **Source** | [https://www.samba.org/](https://www.samba.org/) |
 | **Website** | [https://www.samba.org/](https://www.samba.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `423-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `423-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `423-pkg-krb` | **MIT Kerberos**. Built from ports with MIT KRB5 instead of Heimdal. | Alternative build. |
-| `424-pkg` / `latest` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `424-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `424-pkg-krb` | **MIT Kerberos**. Built from ports with MIT KRB5 instead of Heimdal. | Alternative build. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -113,6 +104,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Samba** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install samba
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -155,6 +154,16 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 |------|----------|-------------|
 | `445` | TCP | SMB |
 | `139` | TCP | NetBIOS session |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `423-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `423-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `423-pkg-krb` | **MIT Kerberos**. Built from ports with MIT KRB5 instead of Heimdal. | Alternative build. |
+| `424-pkg` / `latest` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `424-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `424-pkg-krb` | **MIT Kerberos**. Built from ports with MIT KRB5 instead of Heimdal. | Alternative build. |
 
 **Architectures:** amd64
 **User:** `root` — the service process stays root by design, not dropped to `bsd`

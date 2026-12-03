@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-01T22:59:28Z",
+  "generated": "2026-12-03T10:08:52Z",
   "image": "samba",
   "tags": {
     "423-pkg": {
-      "app_version": "4.23.13",
+      "app_version": "4.23.13_1",
       "arch": "amd64",
-      "generated": "2026-12-01T22:49:55Z",
+      "generated": "2026-12-03T10:06:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,14 +252,14 @@
               "LGPL21+"
             ],
             "name": "avahi-app",
-            "version": "0.8_6"
+            "version": "0.8_7"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -273,21 +273,21 @@
               "BSD4CLAUSE"
             ],
             "name": "cyrus-sasl",
-            "version": "2.1.28_6"
+            "version": "2.1.28_7"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.4,1"
+            "version": "1.16.4_1,1"
           },
           {
             "licenses": [
               "GPLv2+"
             ],
             "name": "dbus-glib",
-            "version": "0.116"
+            "version": "0.116_1"
           },
           {
             "licenses": [
@@ -301,7 +301,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "name": "gamin",
@@ -320,21 +320,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "LGPL20"
             ],
             "name": "glib",
-            "version": "2.88.3,2"
+            "version": "2.88.3_1,2"
           },
           {
             "licenses": [
               "LGPL3"
             ],
             "name": "gmp",
-            "version": "6.3.0"
+            "version": "6.3.0_1"
           },
           {
             "licenses": [
@@ -349,14 +349,14 @@
               "LGPL21+"
             ],
             "name": "gnutls",
-            "version": "3.8.13"
+            "version": "3.8.13_1"
           },
           {
             "licenses": [
               "ICU"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -370,7 +370,7 @@
               "MIT"
             ],
             "name": "jansson",
-            "version": "2.15.1_1"
+            "version": "2.15.1_2"
           },
           {
             "licenses": [
@@ -384,7 +384,7 @@
               "MIT"
             ],
             "name": "libICE",
-            "version": "1.1.2,1"
+            "version": "1.1.2_1,1"
           },
           {
             "licenses": [
@@ -398,7 +398,7 @@
               "MIT"
             ],
             "name": "libX11",
-            "version": "1.8.14,1"
+            "version": "1.8.14_1,1"
           },
           {
             "licenses": [
@@ -412,35 +412,35 @@
               "MIT"
             ],
             "name": "libXdmcp",
-            "version": "1.1.5"
+            "version": "1.1.5_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "libarchive",
-            "version": "3.8.8,1"
+            "version": "3.8.8_1,1"
           },
           {
             "licenses": [
               "LGPL21+"
             ],
             "name": "libdaemon",
-            "version": "0.14_1"
+            "version": "0.14_2"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "libevent",
-            "version": "2.1.13"
+            "version": "2.1.13_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
@@ -448,7 +448,7 @@
               "GPLv2+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4"
+            "version": "1.12.4_1"
           },
           {
             "licenses": [
@@ -456,7 +456,7 @@
               "LGPL21"
             ],
             "name": "libgpg-error",
-            "version": "1.61"
+            "version": "1.61_1"
           },
           {
             "licenses": [
@@ -485,7 +485,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
@@ -500,7 +500,7 @@
               "GPLv3"
             ],
             "name": "libtasn1",
-            "version": "4.21.0"
+            "version": "4.21.0_1"
           },
           {
             "licenses": [
@@ -509,28 +509,28 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libxcb",
-            "version": "1.17.0"
+            "version": "1.17.0_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libxml2",
-            "version": "2.15.4"
+            "version": "2.15.4_1"
           },
           {
             "licenses": [
@@ -552,7 +552,7 @@
               "GPLv2+"
             ],
             "name": "nettle",
-            "version": "3.10.2"
+            "version": "3.10.2_1"
           },
           {
             "licenses": [
@@ -566,21 +566,21 @@
               "OPENLDAP"
             ],
             "name": "openldap26-client",
-            "version": "2.6.15_1"
+            "version": "2.6.15_2"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.5_2"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -601,7 +601,7 @@
               "MIT"
             ],
             "name": "popt",
-            "version": "1.19,2"
+            "version": "1.19_1,2"
           },
           {
             "licenses": [
@@ -630,7 +630,7 @@
               "MIT"
             ],
             "name": "py312-attrs",
-            "version": "26.1.0"
+            "version": "26.1.0_1"
           },
           {
             "licenses": [
@@ -652,7 +652,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1,1"
+            "version": "50.0.1_1,1"
           },
           {
             "licenses": [
@@ -680,7 +680,7 @@
               "MIT"
             ],
             "name": "py312-hpack",
-            "version": "4.2.0"
+            "version": "4.2.0_1"
           },
           {
             "licenses": [
@@ -694,7 +694,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx",
-            "version": "0.28.1_2"
+            "version": "0.28.1_3"
           },
           {
             "licenses": [
@@ -752,7 +752,7 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0,1"
+            "version": "26.4.0_1,1"
           },
           {
             "licenses": [
@@ -810,21 +810,21 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "samba423",
-            "version": "4.23.13"
+            "version": "4.23.13_1"
           },
           {
             "licenses": [
@@ -860,7 +860,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -3106,9 +3106,9 @@
       }
     },
     "424-pkg": {
-      "app_version": "4.24.8",
+      "app_version": "4.24.8_1",
       "arch": "amd64",
-      "generated": "2026-12-01T22:46:19Z",
+      "generated": "2026-12-03T10:08:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3355,14 +3355,14 @@
               "LGPL21+"
             ],
             "name": "avahi-app",
-            "version": "0.8_6"
+            "version": "0.8_7"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "brotli",
-            "version": "1.2.1,1"
+            "version": "1.2.1_1,1"
           },
           {
             "licenses": [
@@ -3376,21 +3376,21 @@
               "BSD4CLAUSE"
             ],
             "name": "cyrus-sasl",
-            "version": "2.1.28_6"
+            "version": "2.1.28_7"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.4,1"
+            "version": "1.16.4_1,1"
           },
           {
             "licenses": [
               "GPLv2+"
             ],
             "name": "dbus-glib",
-            "version": "0.116"
+            "version": "0.116_1"
           },
           {
             "licenses": [
@@ -3404,7 +3404,7 @@
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.10.0_1"
           },
           {
             "name": "gamin",
@@ -3423,21 +3423,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "LGPL20"
             ],
             "name": "glib",
-            "version": "2.88.3,2"
+            "version": "2.88.3_1,2"
           },
           {
             "licenses": [
               "LGPL3"
             ],
             "name": "gmp",
-            "version": "6.3.0"
+            "version": "6.3.0_1"
           },
           {
             "licenses": [
@@ -3452,14 +3452,14 @@
               "LGPL21+"
             ],
             "name": "gnutls",
-            "version": "3.8.13"
+            "version": "3.8.13_1"
           },
           {
             "licenses": [
               "ICU"
             ],
             "name": "icu",
-            "version": "76.1,1"
+            "version": "76.1_1,1"
           },
           {
             "licenses": [
@@ -3473,7 +3473,7 @@
               "MIT"
             ],
             "name": "jansson",
-            "version": "2.15.1_1"
+            "version": "2.15.1_2"
           },
           {
             "licenses": [
@@ -3487,7 +3487,7 @@
               "MIT"
             ],
             "name": "libICE",
-            "version": "1.1.2,1"
+            "version": "1.1.2_1,1"
           },
           {
             "licenses": [
@@ -3501,7 +3501,7 @@
               "MIT"
             ],
             "name": "libX11",
-            "version": "1.8.14,1"
+            "version": "1.8.14_1,1"
           },
           {
             "licenses": [
@@ -3515,35 +3515,35 @@
               "MIT"
             ],
             "name": "libXdmcp",
-            "version": "1.1.5"
+            "version": "1.1.5_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "libarchive",
-            "version": "3.8.8,1"
+            "version": "3.8.8_1,1"
           },
           {
             "licenses": [
               "LGPL21+"
             ],
             "name": "libdaemon",
-            "version": "0.14_1"
+            "version": "0.14_2"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "libevent",
-            "version": "2.1.13"
+            "version": "2.1.13_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.0_1"
           },
           {
             "licenses": [
@@ -3551,7 +3551,7 @@
               "GPLv2+"
             ],
             "name": "libgcrypt",
-            "version": "1.12.4"
+            "version": "1.12.4_1"
           },
           {
             "licenses": [
@@ -3559,7 +3559,7 @@
               "LGPL21"
             ],
             "name": "libgpg-error",
-            "version": "1.61"
+            "version": "1.61_1"
           },
           {
             "licenses": [
@@ -3588,7 +3588,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
@@ -3603,7 +3603,7 @@
               "GPLv3"
             ],
             "name": "libtasn1",
-            "version": "4.21.0"
+            "version": "4.21.0_1"
           },
           {
             "licenses": [
@@ -3612,28 +3612,28 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2"
+            "version": "1.4.2_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libxcb",
-            "version": "1.17.0"
+            "version": "1.17.0_1"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "libxml2",
-            "version": "2.15.4"
+            "version": "2.15.4_1"
           },
           {
             "licenses": [
@@ -3655,7 +3655,7 @@
               "GPLv2+"
             ],
             "name": "nettle",
-            "version": "3.10.2"
+            "version": "3.10.2_1"
           },
           {
             "licenses": [
@@ -3669,21 +3669,21 @@
               "OPENLDAP"
             ],
             "name": "openldap26-client",
-            "version": "2.6.15_1"
+            "version": "2.6.15_2"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "p11-kit",
-            "version": "0.26.5_1"
+            "version": "0.26.5_2"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49"
+            "version": "10.49_1"
           },
           {
             "licenses": [
@@ -3704,7 +3704,7 @@
               "MIT"
             ],
             "name": "popt",
-            "version": "1.19,2"
+            "version": "1.19_1,2"
           },
           {
             "licenses": [
@@ -3733,7 +3733,7 @@
               "MIT"
             ],
             "name": "py312-attrs",
-            "version": "26.1.0"
+            "version": "26.1.0_1"
           },
           {
             "licenses": [
@@ -3755,7 +3755,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "50.0.1,1"
+            "version": "50.0.1_1,1"
           },
           {
             "licenses": [
@@ -3783,7 +3783,7 @@
               "MIT"
             ],
             "name": "py312-hpack",
-            "version": "4.2.0"
+            "version": "4.2.0_1"
           },
           {
             "licenses": [
@@ -3797,7 +3797,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx",
-            "version": "0.28.1_2"
+            "version": "0.28.1_3"
           },
           {
             "licenses": [
@@ -3855,7 +3855,7 @@
               "APACHE20"
             ],
             "name": "py312-pyopenssl",
-            "version": "26.4.0,1"
+            "version": "26.4.0_1,1"
           },
           {
             "licenses": [
@@ -3913,21 +3913,21 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.16"
+            "version": "3.12.16_1"
           },
           {
             "licenses": [
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "samba424",
-            "version": "4.24.8"
+            "version": "4.24.8_1"
           },
           {
             "licenses": [
@@ -3963,7 +3963,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
