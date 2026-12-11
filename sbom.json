@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T10:08:52Z",
+  "generated": "2026-12-11T00:22:31Z",
   "image": "samba",
   "tags": {
     "423-pkg": {
@@ -5179,9 +5179,9 @@
       }
     },
     "424-pkg-latest": {
-      "app_version": "4.24.8_1",
+      "app_version": "4.24.9",
       "arch": "amd64",
-      "generated": "2026-12-01T22:48:05Z",
+      "generated": "2026-12-11T00:21:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5246,7 +5246,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -5365,7 +5365,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -5386,7 +5386,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -5554,7 +5554,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -5633,7 +5633,7 @@
               "LGPL21"
             ],
             "name": "libgpg-error",
-            "version": "1.61_1"
+            "version": "1.62"
           },
           {
             "licenses": [
@@ -5686,7 +5686,7 @@
               "LGPL3+"
             ],
             "name": "libunistring",
-            "version": "1.4.2_1"
+            "version": "1.5"
           },
           {
             "licenses": [
@@ -5736,7 +5736,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -5785,7 +5785,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-aioquic",
-            "version": "1.8.0"
+            "version": "1.9.1"
           },
           {
             "licenses": [
@@ -5814,7 +5814,7 @@
               "MPL20"
             ],
             "name": "py312-certifi",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "licenses": [
@@ -5922,7 +5922,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-pylsqpack",
-            "version": "1.1.1"
+            "version": "1.1.2"
           },
           {
             "licenses": [
@@ -6001,14 +6001,14 @@
               "GPLv3+"
             ],
             "name": "samba424",
-            "version": "4.24.8_1"
+            "version": "4.24.9"
           },
           {
             "licenses": [
               "LGPL3"
             ],
-            "name": "talloc244",
-            "version": "2.4.4"
+            "name": "talloc250",
+            "version": "2.5.0"
           },
           {
             "licenses": [
@@ -6021,8 +6021,8 @@
             "licenses": [
               "LGPL3"
             ],
-            "name": "tevent017",
-            "version": "0.17.1_1"
+            "name": "tevent0174",
+            "version": "0.17.4"
           },
           {
             "licenses": [
@@ -6037,7 +6037,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0"
           }
         ],
         "go": [],
@@ -6048,7 +6048,7 @@
           {
             "name": "aioquic",
             "purl": "",
-            "version": "1.8.0"
+            "version": "1.9.1"
           },
           {
             "name": "anyio",
@@ -6068,7 +6068,7 @@
           {
             "name": "certifi",
             "purl": "",
-            "version": "2026.10.23"
+            "version": "2026.11.20"
           },
           {
             "name": "cffi",
@@ -6148,7 +6148,7 @@
           {
             "name": "pylsqpack",
             "purl": "",
-            "version": "1.1.1"
+            "version": "1.1.2"
           },
           {
             "name": "pyopenssl",
