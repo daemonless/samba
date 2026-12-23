@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:45:50Z",
+  "generated": "2026-12-23T13:58:34Z",
   "image": "samba",
   "tags": {
     "423-pkg": {
@@ -2076,9 +2076,9 @@
       }
     },
     "423-pkg-latest": {
-      "app_version": "4.23.14",
+      "app_version": "4.23.15",
       "arch": "amd64",
-      "generated": "2026-12-15T15:32:56Z",
+      "generated": "2026-12-23T13:57:42Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2514,7 +2514,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -2611,7 +2611,7 @@
               "OPENLDAP"
             ],
             "name": "lmdb0",
-            "version": "0.9.36_1"
+            "version": "0.9.38"
           },
           {
             "licenses": [
@@ -2654,7 +2654,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -2726,7 +2726,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "51.0.1,1"
+            "version": "51.0.1_1,1"
           },
           {
             "licenses": [
@@ -2761,14 +2761,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
@@ -2782,7 +2782,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "licenses": [
@@ -2860,7 +2860,7 @@
           {
             "licenses": [
               "MIT",
-              "APACHE20"
+              "Apache-2.0"
             ],
             "name": "py312-trio",
             "version": "0.35.0"
@@ -2898,28 +2898,28 @@
               "GPLv3+"
             ],
             "name": "samba423",
-            "version": "4.23.14"
+            "version": "4.23.15"
           },
           {
             "licenses": [
               "LGPL3"
             ],
-            "name": "talloc244",
-            "version": "2.4.4"
+            "name": "talloc260",
+            "version": "2.6.0"
           },
           {
             "licenses": [
               "GPLv3"
             ],
-            "name": "tdb1",
-            "version": "1.4.14,1"
+            "name": "tdb1415",
+            "version": "1.4.15,1"
           },
           {
             "licenses": [
               "LGPL3"
             ],
-            "name": "tevent017",
-            "version": "0.17.1_1"
+            "name": "tevent0174",
+            "version": "0.17.4_1"
           },
           {
             "licenses": [
@@ -3005,12 +3005,12 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "hyperframe",
@@ -3020,7 +3020,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "name": "markdown",
@@ -5179,9 +5179,9 @@
       }
     },
     "424-pkg-latest": {
-      "app_version": "4.24.10",
+      "app_version": "4.24.11",
       "arch": "amd64",
-      "generated": "2026-12-15T15:34:14Z",
+      "generated": "2026-12-23T13:57:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5617,7 +5617,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.2"
+            "version": "3.8.3"
           },
           {
             "licenses": [
@@ -5714,7 +5714,7 @@
               "OPENLDAP"
             ],
             "name": "lmdb0",
-            "version": "0.9.36_1"
+            "version": "0.9.38"
           },
           {
             "licenses": [
@@ -5757,7 +5757,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
@@ -5829,7 +5829,7 @@
               "APACHE20"
             ],
             "name": "py312-cryptography",
-            "version": "51.0.1,1"
+            "version": "51.0.1_1,1"
           },
           {
             "licenses": [
@@ -5864,14 +5864,14 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-httpcore2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "py312-httpx2",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "licenses": [
@@ -5885,7 +5885,7 @@
               "BSD3CLAUSE"
             ],
             "name": "py312-idna",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "licenses": [
@@ -5963,7 +5963,7 @@
           {
             "licenses": [
               "MIT",
-              "APACHE20"
+              "Apache-2.0"
             ],
             "name": "py312-trio",
             "version": "0.35.0"
@@ -6001,14 +6001,14 @@
               "GPLv3+"
             ],
             "name": "samba424",
-            "version": "4.24.10"
+            "version": "4.24.11"
           },
           {
             "licenses": [
               "LGPL3"
             ],
-            "name": "talloc250",
-            "version": "2.5.0"
+            "name": "talloc260",
+            "version": "2.6.0"
           },
           {
             "licenses": [
@@ -6022,7 +6022,7 @@
               "LGPL3"
             ],
             "name": "tevent0174",
-            "version": "0.17.4"
+            "version": "0.17.4_1"
           },
           {
             "licenses": [
@@ -6108,12 +6108,12 @@
           {
             "name": "httpcore2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "httpx2",
             "purl": "",
-            "version": "2.16.0"
+            "version": "2.18.1"
           },
           {
             "name": "hyperframe",
@@ -6123,7 +6123,7 @@
           {
             "name": "idna",
             "purl": "",
-            "version": "3.21"
+            "version": "3.22"
           },
           {
             "name": "markdown",
