@@ -3,7 +3,7 @@ name: samba
 x-daemonless:
   title: "Samba"
   icon: ":material-folder-network:"
-  category: "Network"
+  category: "Storage & Backup"
   description: "SMB/CIFS file sharing and Active Directory compatible Domain Controller for FreeBSD."
   upstream_url: "https://www.samba.org/"
   web_url: "https://www.samba.org/"
